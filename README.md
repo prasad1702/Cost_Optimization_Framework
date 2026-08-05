@@ -78,11 +78,7 @@ Instance Start job everyday
 | CSP | Resource | Scheduled based | Event based | Resizing | Remark |
 | --- | -------- | --------------- | ----------- | -------- | ------ |
 | AWS | EC2      | Yes             | No          | No       | N/A    |
-| AWS | ASG      | No              | No          | No       | N/A    |
-| AWS | RDS        | No            | No          | No       | N/A    |
 | Azure | VM       | Yes           | No          | No       | N/A    |
-| Azure | VMSS     | No            | No          | No       | N/A    |
-| Azure | AzureSQL | No            | No          | No       | N/A    |
 
 
 
